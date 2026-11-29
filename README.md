@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/src/assets/images/banner.png" alt="Astronaute codant sur un ordinateur portable" width="640">
+<img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/images/banner.png" alt="Astronaute codant sur un ordinateur portable" width="640">
 
 # Salut, moi c'est Paul 👋
 
@@ -25,32 +25,37 @@ derrière les systèmes informatiques.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/src/assets/logos/portfolio.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/portfolio">Portfolio</a></strong><br>
-      Mon site personnel, rapide, accessible et déployé dans des conteneurs Docker durcis.<br>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/portfolio.svg" alt="" width="48"><br>
+      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/portfolio">Portfolio</a></strong><br>
+      Mon site personnel : rapide, accessible et servi par des conteneurs Docker durcis.<br>
       <a href="https://paulviandier.com">paulviandier.com</a>
     </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/src/assets/logos/astrolabe.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/Astrolabe">Astrolabe</a></strong><br>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/astrolabe.svg" alt="" width="48"><br>
+      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/astrolabe">Astrolabe</a></strong><br>
       Un planificateur d'observation astronomique : nuit, Lune, météo, planètes et objets Messier.<br>
       <a href="https://astro.paulviandier.com">astro.paulviandier.com</a>
     </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/src/assets/logos/exoscope.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/ExoScope">ExoScope</a></strong><br>
-      Un explorateur pédagogique d'exoplanètes, à partir du catalogue de la NASA.<br>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/exoscope.svg" alt="" width="48"><br>
+      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/exoscope">ExoScope</a></strong><br>
+      Un explorateur pédagogique d'exoplanètes, construit sur le catalogue de la NASA Exoplanet Archive.<br>
       <a href="https://exo.paulviandier.com">exo.paulviandier.com</a>
     </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/src/assets/logos/aegis.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/Aegis">Aegis</a></strong><br>
-      Un analyseur défensif de sécurité web : après vérification de la propriété d'un domaine par DNS, il examine HTTPS, TLS, en-têtes, CSP, cookies et redirections, puis produit un rapport priorisé et actionnable.<br>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/aegis.svg" alt="" width="48"><br>
+      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/aegis">Aegis</a></strong><br>
+      Un analyseur défensif de sécurité web : HTTPS, TLS, en-têtes, CSP et cookies d'un domaine vérifié par DNS.<br>
       <a href="https://aegis.paulviandier.com">aegis.paulviandier.com</a>
     </td>
   </tr>
 </table>
+
+Ces quatre sites partagent un même dépôt, [`paulviandier`](https://github.com/506f6c6c7578/paulviandier) : un socle visuel, un outillage et
+des versions de dépendances communs, et un dossier par projet.
 
 ## 🛠️ Outils du quotidien
 
@@ -70,6 +75,6 @@ Une question, un projet ou simplement l'envie de parler d'astrophysique, de code
 
 <div align="center">
 
-<sub>Tous mes projets sont publics pour être consultés : consulte la licence de chaque dépôt avant toute réutilisation.</sub>
+<sub>Mon code est public pour être lu : consulte la licence du dépôt avant toute réutilisation.</sub>
 
 </div>
