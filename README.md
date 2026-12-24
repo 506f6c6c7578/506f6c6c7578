@@ -1,63 +1,49 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/images/banner.png" alt="Astronaute codant sur un ordinateur portable" width="640">
+<a href="https://paulviandier.com"><img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/public/og-fr.png" alt="Paul Viandier, cybersécurité offensive et astrophysique" width="640"></a>
 
-# Salut, moi c'est Paul 👋
+# Je cherche les failles. Et les étoiles.
 
-**Astrophysique, code et cybersécurité.**
-Développeur Python et web, passionné par les mystères de l'Univers et par les mécanismes qui se cachent
-derrière les systèmes informatiques.
+**Paul Viandier, 21 ans.**<br>
+Je me forme à la sécurité offensive, du pentest au Red Teaming, en passant par Active Directory.<br>
+L'astrophysique est mon autre terrain d'exploration.
 
-[![Portfolio](https://img.shields.io/badge/paulviandier.com-0F172A?style=for-the-badge&logo=astro&logoColor=white)](https://paulviandier.com)
-[![Contact](https://img.shields.io/badge/Me%20contacter-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](https://paulviandier.com/contact)
+[![Portfolio](https://img.shields.io/badge/paulviandier.com-8756E5?style=for-the-badge&logo=astro&logoColor=white)](https://paulviandier.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/506f6c6c7578)
+[![Contact](https://img.shields.io/badge/Me%20contacter-212C42?style=for-the-badge&logo=maildotru&logoColor=white)](https://paulviandier.com/contact/)
 
 </div>
 
 ---
 
-## 🔭 Ce qui m'anime
+## Ce qui m'anime
 
-- **Astrophysique et cosmologie** : comprendre l'Univers et rendre ces connaissances accessibles.
+- **Sécurité offensive** : comprendre comment un système cède, pour savoir comment le défendre.
 - **Programmation** : Python et développement web, avec un goût pour le code propre, typé et testé.
-- **Cybersécurité** : pentest, red teaming et sécurité par défaut dans tout ce que je construis.
+- **Astrophysique** : comprendre des objets que l'on ne touchera jamais, par la seule lumière qu'ils nous envoient.
 
-## 🚀 Projets
+## Projet
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/portfolio.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/portfolio">Portfolio</a></strong><br>
-      Mon site personnel : rapide, accessible et servi par des conteneurs Docker durcis.<br>
-      <a href="https://paulviandier.com">paulviandier.com</a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/astrolabe.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/astrolabe">Astrolabe</a></strong><br>
-      Un planificateur d'observation astronomique : nuit, Lune, météo, planètes et objets Messier.<br>
-      <a href="https://astro.paulviandier.com">astro.paulviandier.com</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/exoscope.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/exoscope">ExoScope</a></strong><br>
-      Un explorateur pédagogique d'exoplanètes, construit sur le catalogue de la NASA Exoplanet Archive.<br>
-      <a href="https://exo.paulviandier.com">exo.paulviandier.com</a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/506f6c6c7578/paulviandier/main/apps/portfolio/src/assets/logos/aegis.svg" alt="" width="48"><br>
-      <strong><a href="https://github.com/506f6c6c7578/paulviandier/tree/main/apps/aegis">Aegis</a></strong><br>
-      Un analyseur défensif de sécurité web : HTTPS, TLS, en-têtes, CSP et cookies d'un domaine vérifié par DNS.<br>
-      <a href="https://aegis.paulviandier.com">aegis.paulviandier.com</a>
-    </td>
-  </tr>
-</table>
+### [Portfolio](https://github.com/506f6c6c7578/portfolio)
 
-Ces quatre sites partagent un même dépôt, [`paulviandier`](https://github.com/506f6c6c7578/paulviandier) : un socle visuel, un outillage et
-des versions de dépendances communs, et un dossier par projet.
+Mon site personnel, conçu comme une application à défendre : politique de sécurité stricte, formulaire vérifié côté serveur et aucun traceur publicitaire. En français et en anglais.
 
-## 🛠️ Outils du quotidien
+`Astro` `React` `TypeScript` `Tailwind CSS` `Docker`
+
+## Outils de sécurité
+
+Les classiques du métier. Je les connais, et j'apprends à les maîtriser.
+
+| Domaine          | Outils                                  |
+| ---------------- | --------------------------------------- |
+| Reconnaissance   | Nmap, Amass, Shodan, Nuclei             |
+| Web              | Burp Suite, ffuf, Gobuster, sqlmap      |
+| Active Directory | BloodHound, Impacket, NetExec, Kerbrute |
+| Mots de passe    | Hashcat, John the Ripper, Hydra         |
+| Pivot et C2      | Ligolo-ng, Chisel, Sliver               |
+| Analyse          | Wireshark, Ghidra, CyberChef            |
+
+## Outils de développement
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
@@ -68,13 +54,6 @@ des versions de dépendances communs, et un dossier par projet.
 [![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)](https://nginx.org)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org)
 
-## 📫 Me joindre
+## Me joindre
 
-Une question, un projet ou simplement l'envie de parler d'astrophysique, de code ou de sécurité ?
-Écris-moi via le [formulaire de contact](https://paulviandier.com/contact).
-
-<div align="center">
-
-<sub>Mon code est public pour être lu : consulte la licence du dépôt avant toute réutilisation.</sub>
-
-</div>
+Une opportunité, un projet, une simple question ? Écrivez-moi via le [formulaire de contact](https://paulviandier.com/contact/) ou à [contact@paulviandier.com](mailto:contact@paulviandier.com).
