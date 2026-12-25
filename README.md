@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://paulviandier.com"><img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/public/og-fr.png" alt="Paul Viandier, cybersécurité offensive et astrophysique" width="640"></a>
+<a href="https://paulviandier.com"><img src="https://raw.githubusercontent.com/506f6c6c7578/portfolio/main/public/og/home-fr.png" alt="Paul Viandier, cybersécurité offensive et astrophysique" width="640"></a>
 
 # Je cherche les failles. Et les étoiles.
 
