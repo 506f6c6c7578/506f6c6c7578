@@ -19,10 +19,25 @@ L'astrophysique est mon autre terrain d'exploration.
 ## Ce qui m'anime
 
 - **Sécurité offensive** : comprendre comment un système cède, pour savoir comment le défendre.
-- **Programmation** : Python et développement web, avec un goût pour le code propre, typé et testé.
+- **Programmation** : Python, Swift et développement web, avec un goût pour le code propre, typé et testé.
 - **Astrophysique** : comprendre des objets que l'on ne touchera jamais, par la seule lumière qu'ils nous envoient.
 
-## Projet
+## Projets
+
+### [Nucleus](https://github.com/506f6c6c7578/Nucleus)
+
+<a href="https://nucleus.paulviandier.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/506f6c6c7578/Nucleus/main/docs/images/fr/uninstall-dark.png">
+    <img src="https://raw.githubusercontent.com/506f6c6c7578/Nucleus/main/docs/images/fr/uninstall-light.png" alt="Nucleus : désinstallation d'une application avec la liste de ses fichiers résiduels" width="640">
+  </picture>
+</a>
+
+Une application macOS native et open source, pour désinstaller proprement ses applications, libérer de l'espace, gérer Homebrew et garder un œil sur son Mac. Chaque suppression est expliquée, confirmée et vérifiée deux fois, et aucune donnée n'est collectée. En français et en anglais, avec une commande pour le terminal.
+
+[Site web](https://nucleus.paulviandier.com) · [Télécharger](https://github.com/506f6c6c7578/Nucleus/releases/latest)
+
+`Swift 6` `SwiftUI` `Swift Package Manager` `Sparkle`
 
 ### [Portfolio](https://github.com/506f6c6c7578/portfolio)
 
@@ -46,6 +61,7 @@ Les classiques du métier. Je les connais, et j'apprends à les maîtriser.
 ## Outils de développement
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
+[![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)](https://www.swift.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build)
 [![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
